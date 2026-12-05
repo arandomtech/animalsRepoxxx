@@ -130,8 +130,8 @@ local v7 = {
 		["Generation"] = 11,
 		["ObtainedFrom"] = nil,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Holy Arepa"] = {
@@ -264,8 +264,8 @@ local v7 = {
 		["Generation"] = 67,
 		["ObtainedFrom"] = nil,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Pengolino Nuvoletto"] = {
@@ -495,8 +495,8 @@ local v7 = {
 		["Generation"] = 270,
 		["ObtainedFrom"] = nil,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Gato Celesto"] = {
@@ -749,8 +749,8 @@ local v7 = {
 		["Generation"] = 1400,
 		["ObtainedFrom"] = nil,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Sealo Regalo"] = {
@@ -760,8 +760,8 @@ local v7 = {
 		["Generation"] = 1825,
 		["ObtainedFrom"] = nil,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Buho del Cielo"] = {
@@ -1114,8 +1114,8 @@ local v7 = {
 		["Price"] = 4300000,
 		["Generation"] = 12250,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Tree Tree Tree Sahur"] = {
@@ -1125,8 +1125,8 @@ local v7 = {
 		["Price"] = 4950000,
 		["Generation"] = 17000,
 		["ObtainedFrom"] = {
-			["Source"] = "Santa\'s Fuse",
-			["Obtainable"] = false
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
 		}
 	},
 	["Spongini Quackini"] = {
@@ -2377,6 +2377,54 @@ local v7 = {
 			["Source"] = "DLC Codes",
 			["Obtainable"] = true
 		}
+	},
+	["Santa Corni"] = {
+		["DisplayName"] = "Santa Corni",
+		["Rarity"] = "Brainrot God",
+		["Price"] = 36000000,
+		["Generation"] = 207500,
+		["ObtainedFrom"] = nil,
+		["IsEnabled"] = nil,
+		["ObtainedFrom"] = {
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
+		},
+		["IsEnabled"] = function() -- name: IsEnabled
+			-- upvalues: (copy) v_u_6
+			return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+		end
+	},
+	["Frognog"] = {
+		["DisplayName"] = "Frognog",
+		["Rarity"] = "Brainrot God",
+		["Price"] = 62500000,
+		["Generation"] = 292500,
+		["ObtainedFrom"] = nil,
+		["IsEnabled"] = nil,
+		["ObtainedFrom"] = {
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
+		},
+		["IsEnabled"] = function() -- name: IsEnabled
+			-- upvalues: (copy) v_u_6
+			return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+		end
+	},
+	["Nutcracker"] = {
+		["DisplayName"] = "Nutcracker",
+		["Rarity"] = "Brainrot God",
+		["Price"] = 79000000,
+		["Generation"] = 324750,
+		["ObtainedFrom"] = nil,
+		["IsEnabled"] = nil,
+		["ObtainedFrom"] = {
+			["Source"] = "Christmas Fuse",
+			["Obtainable"] = true
+		},
+		["IsEnabled"] = function() -- name: IsEnabled
+			-- upvalues: (copy) v_u_6
+			return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+		end
 	},
 	["La Vacca Saturno Saturnita"] = {
 		["DisplayName"] = "La Vacca Saturno Saturnita",
@@ -6634,7 +6682,7 @@ v7["Timmy Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7.Papafrito = {
@@ -6656,7 +6704,7 @@ v7["Ball Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7.Kitsune = {
@@ -6678,7 +6726,7 @@ v7["Bird Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7.Keyman = {
@@ -6703,11 +6751,107 @@ v7["Los Keymen"] = {
 		["Obtainable"] = true
 	}
 }
+v7["Torrtuginni Festivini"] = {
+	["DisplayName"] = "Torrtuginni Festivini",
+	["Rarity"] = "Secret",
+	["Price"] = 400000000,
+	["Generation"] = 1400000,
+	["ObtainedFrom"] = nil,
+	["IsEnabled"] = nil,
+	["ObtainedFrom"] = {
+		["Source"] = "Christmas Fuse",
+		["Obtainable"] = true
+	},
+	["IsEnabled"] = function() -- name: IsEnabled
+		-- upvalues: (copy) v_u_6
+		return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+	end
+}
+v7["Gingee and Tree"] = {
+	["DisplayName"] = "Gingee and Tree",
+	["Rarity"] = "Secret",
+	["Price"] = 1300000000,
+	["Generation"] = 8000000,
+	["ObtainedFrom"] = nil,
+	["IsEnabled"] = nil,
+	["ObtainedFrom"] = {
+		["Source"] = "Christmas Fuse",
+		["Obtainable"] = true
+	},
+	["IsEnabled"] = function() -- name: IsEnabled
+		-- upvalues: (copy) v_u_6
+		return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+	end
+}
+v7["Tang Tang Krampulang"] = {
+	["DisplayName"] = "Tang Tang Krampulang",
+	["Rarity"] = "Secret",
+	["Price"] = 3850000000,
+	["Generation"] = 31500000,
+	["ObtainedFrom"] = nil,
+	["IsEnabled"] = nil,
+	["ObtainedFrom"] = {
+		["Source"] = "Christmas Fuse",
+		["Obtainable"] = true
+	},
+	["IsEnabled"] = function() -- name: IsEnabled
+		-- upvalues: (copy) v_u_6
+		return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+	end
+}
+v7["X-Mas Spirit"] = {
+	["DisplayName"] = "X-Mas Spirit",
+	["Rarity"] = "Secret",
+	["Price"] = 23000000000,
+	["Generation"] = 76000000,
+	["ObtainedFrom"] = nil,
+	["IsEnabled"] = nil,
+	["ObtainedFrom"] = {
+		["Source"] = "Christmas Fuse",
+		["Obtainable"] = true
+	},
+	["IsEnabled"] = function() -- name: IsEnabled
+		-- upvalues: (copy) v_u_6
+		return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+	end
+}
+v7["Jolly Moby"] = {
+	["DisplayName"] = "Jolly Moby",
+	["Rarity"] = "Secret",
+	["Price"] = 195000000000,
+	["Generation"] = 195000000,
+	["ObtainedFrom"] = nil,
+	["IsEnabled"] = nil,
+	["ObtainedFrom"] = {
+		["Source"] = "Christmas Fuse",
+		["Obtainable"] = true
+	},
+	["IsEnabled"] = function() -- name: IsEnabled
+		-- upvalues: (copy) v_u_6
+		return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+	end
+}
+v7.Krampus = {
+	["DisplayName"] = "Krampus",
+	["Rarity"] = "Secret",
+	["Price"] = 450000000000,
+	["Generation"] = 450000000,
+	["ObtainedFrom"] = nil,
+	["IsEnabled"] = nil,
+	["ObtainedFrom"] = {
+		["Source"] = "Christmas Fuse",
+		["Obtainable"] = true
+	},
+	["IsEnabled"] = function() -- name: IsEnabled
+		-- upvalues: (copy) v_u_6
+		return v_u_6.Methods.IsEnabled("Update-12/05/2026")
+	end
+}
 v7["Skibidi Toilet"] = {
 	["DisplayName"] = "Skibidi Toilet",
 	["Rarity"] = "OG",
-	["Price"] = 450000000000,
-	["Generation"] = 450000000,
+	["Price"] = 500000000000,
+	["Generation"] = 500000000,
 	["ObtainedFrom"] = nil,
 	["TriggerEvent"] = "Skibidi",
 	["SpawnVFX"] = "Skibidi Toilet",
@@ -6748,8 +6892,8 @@ v7["Headless Horseman"] = {
 	["ObtainedFrom"] = nil,
 	["DisplayName"] = "Headless Horseman",
 	["Rarity"] = "OG",
-	["Price"] = 600000000000,
-	["Generation"] = 600000000,
+	["Price"] = 650000000000,
+	["Generation"] = 650000000,
 	["ObtainedFrom"] = {
 		["Source"] = "Witch\'s Fuse",
 		["Obtainable"] = false
@@ -6758,8 +6902,8 @@ v7["Headless Horseman"] = {
 v7.Meowl = {
 	["DisplayName"] = "Meowl",
 	["Rarity"] = "OG",
-	["Price"] = 650000000000,
-	["Generation"] = 600000000,
+	["Price"] = 700000000000,
+	["Generation"] = 700000000,
 	["ObtainedFrom"] = nil,
 	["TriggerEvent"] = "Meowl",
 	["SpawnVFX"] = "Meowl",
@@ -6773,8 +6917,8 @@ v7.Meowl = {
 v7["John Pork"] = {
 	["DisplayName"] = "John Pork",
 	["Rarity"] = "OG",
-	["Price"] = 500000000000,
-	["Generation"] = 500000000,
+	["Price"] = 550000000000,
+	["Generation"] = 550000000,
 	["ObtainedFrom"] = nil,
 	["TriggerEventBeforeDelay"] = true,
 	["TriggerEvent"] = "John Pork",
@@ -7699,7 +7843,7 @@ v7["Noobini Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Spinny Bros"] = {
@@ -7710,7 +7854,7 @@ v7["Spinny Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Tang Bros"] = {
@@ -7721,7 +7865,7 @@ v7["Tang Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Nacho Bros"] = {
@@ -7732,7 +7876,7 @@ v7["Nacho Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Tic Bros"] = {
@@ -7743,7 +7887,7 @@ v7["Tic Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Scorpi Bros"] = {
@@ -7754,7 +7898,7 @@ v7["Scorpi Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Machine Bros"] = {
@@ -7765,7 +7909,7 @@ v7["Machine Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Sammyni Bros"] = {
@@ -7776,7 +7920,7 @@ v7["Sammyni Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Cabin Bros"] = {
@@ -7787,7 +7931,7 @@ v7["Cabin Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Scary Bros"] = {
@@ -7798,7 +7942,7 @@ v7["Scary Bros"] = {
 	["ObtainedFrom"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Bros Machine",
-		["Obtainable"] = true
+		["Obtainable"] = false
 	}
 }
 v7["Penguino Ornamino"] = {
@@ -7807,15 +7951,10 @@ v7["Penguino Ornamino"] = {
 	["Price"] = 72500000,
 	["Generation"] = 310000,
 	["ObtainedFrom"] = nil,
-	["IsEnabled"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Advent Calendar",
 		["Obtainable"] = true
-	},
-	["IsEnabled"] = function() -- name: IsEnabled
-		-- upvalues: (copy) v_u_6
-		return v_u_6.Methods.IsEnabled("Update-12/01/2026")
-	end
+	}
 }
 v7["Santalucci Natalucci"] = {
 	["DisplayName"] = "Santalucci Natalucci",
@@ -7823,15 +7962,10 @@ v7["Santalucci Natalucci"] = {
 	["Price"] = 775500000,
 	["Generation"] = 3600000,
 	["ObtainedFrom"] = nil,
-	["IsEnabled"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Advent Calendar",
 		["Obtainable"] = true
-	},
-	["IsEnabled"] = function() -- name: IsEnabled
-		-- upvalues: (copy) v_u_6
-		return v_u_6.Methods.IsEnabled("Update-12/01/2026")
-	end
+	}
 }
 v7["Ski Ski Tree"] = {
 	["DisplayName"] = "Ski Ski Tree",
@@ -7839,15 +7973,10 @@ v7["Ski Ski Tree"] = {
 	["Price"] = 1050000000,
 	["Generation"] = 5750000,
 	["ObtainedFrom"] = nil,
-	["IsEnabled"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Advent Calendar",
 		["Obtainable"] = true
-	},
-	["IsEnabled"] = function() -- name: IsEnabled
-		-- upvalues: (copy) v_u_6
-		return v_u_6.Methods.IsEnabled("Update-12/01/2026")
-	end
+	}
 }
 v7["Coco and Mallo"] = {
 	["DisplayName"] = "Coco and Mallo",
@@ -7855,15 +7984,10 @@ v7["Coco and Mallo"] = {
 	["Price"] = 2050000000,
 	["Generation"] = 15500000,
 	["ObtainedFrom"] = nil,
-	["IsEnabled"] = nil,
 	["ObtainedFrom"] = {
 		["Source"] = "Advent Calendar",
 		["Obtainable"] = true
-	},
-	["IsEnabled"] = function() -- name: IsEnabled
-		-- upvalues: (copy) v_u_6
-		return v_u_6.Methods.IsEnabled("Update-12/01/2026")
-	end
+	}
 }
 v7["Wheelchair Granny"] = {
 	["DisplayName"] = "Granny",
